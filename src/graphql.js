@@ -45,8 +45,8 @@ export const fetchGraphQL = async (query, variables = {}, timeoutMs = 10000) => 
 // GraphQL Queries
 export const queries = {
   getAllPosts: `
-    query AllPosts {
-      posts(first: 100) {
+    query AllPosts($first: Int!, $after: String) {
+      posts(first: $first, after: $after) {
         nodes {
           id
           author {
@@ -67,6 +67,10 @@ export const queries = {
             }
           }
           content
+        }
+        pageInfo {
+          endCursor
+          hasNextPage
         }
       }
     }
@@ -130,42 +134,4 @@ export const queries = {
     }
   `,
 
-  getAllProducts: `
-    query AllProducts {
-      products(first: 20) {
-        nodes {
-          id
-          databaseId
-          name
-          slug
-          link
-          image {
-            sourceUrl
-          }
-          price
-          regularPrice
-          description
-        }
-      }
-    }
-  `,
-
-  getProductBySlug: `
-    query GetProductBySlug($slug: String!) {
-      productBySlug(slug: $slug) {
-        id
-        databaseId
-        name
-        slug
-        link
-        image {
-          sourceUrl
-        }
-        price
-        regularPrice
-        description
-        shortDescription
-      }
-    }
-  `,
 };

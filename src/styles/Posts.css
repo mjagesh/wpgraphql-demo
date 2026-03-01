@@ -25,6 +25,49 @@
   margin-top: 2rem;
 }
 
+/* loading skeleton styles */
+@keyframes pulse {
+  0% {
+    background-color: #f4f4f4;
+  }
+  50% {
+    background-color: #eaeaea;
+  }
+  100% {
+    background-color: #f4f4f4;
+  }
+}
+
+.skeleton {
+  animation: pulse 1.5s infinite ease-in-out;
+  border-radius: 8px;
+}
+
+.skeleton-title {
+  width: 60%;
+  height: 24px;
+  margin-bottom: 1rem;
+}
+
+.skeleton-excerpt {
+  width: 100%;
+  height: 16px;
+  margin-bottom: 0.8rem;
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.skeleton-button {
+  width: 120px;
+  height: 36px;
+  margin-top: 1rem;
+}
+
 .post-card {
   background: white;
   border-radius: 8px;

@@ -1,6 +1,8 @@
+import { Link } from 'react-router-dom';
 import '../styles/Home.css';
 
 export default function Home() {
+
   return (
     <div className="home">
       <div className="hero">
@@ -10,12 +12,9 @@ export default function Home() {
           blog posts and products from a WordPress site using GraphQL API.
         </p>
         <div className="hero-buttons">
-          <a href="/posts" className="btn btn-primary">
+          <Link to="/posts" className="btn btn-primary">
             Read Blog Posts
-          </a>
-          <a href="/shop" className="btn btn-secondary">
-            Shop Products
-          </a>
+          </Link>
         </div>
       </div>
 
