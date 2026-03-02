@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="380" height="100">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- JAGESH - bold, large -->
+  <text
+    x="20"
+    y="58"
+    font-family="Montserrat, Helvetica Neue, sans-serif"
+    font-size="52"
+    font-weight="700"
+    fill="#111111"
+    letter-spacing="10"
+  >JAGESH</text>
+
+  <!-- Thin accent line -->
+  <rect x="20" y="66" width="200" height="1.5" fill="#111111" opacity="0.15"/>
+
+  <!-- MADHAIYAN - light weight, small -->
+  <text
+    x="22"
+    y="88"
+    font-family="Montserrat, Helvetica Neue, sans-serif"
+    font-size="13"
+    font-weight="300"
+    fill="#555555"
+    letter-spacing="7"
+  >MADHAIYAN</text>
+
+</svg>
